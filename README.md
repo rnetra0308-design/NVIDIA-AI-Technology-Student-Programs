@@ -18,15 +18,30 @@ This repository is intended to help students explore NVIDIA AI technologies thro
 2. Add or open project files in the repository.
 3. Follow the instructions in each project directory when available.
 
+## Week 1: Baseline Assessment
+
+The Week 1 baseline assessment for Netra R is available in [`baseline_results.txt`](baseline_results.txt).
+
+### Python Exercise Submissions
+
+- [Even or Odd](even_odd.jpeg)
+- [Largest Number](largest_number.jpeg)
+- [Multiplication Table](multiplication_table.jpeg)
+- [Positive or Negative](positive_negative.jpeg)
+- [Sum of Numbers](sum_of_numbers.jpeg)
+
 ## Repository Structure
 
 ```text
 .
 ├── README.md
-└── projects/        # Student projects and examples
+├── baseline_results.txt
+├── even_odd.jpeg
+├── largest_number.jpeg
+├── multiplication_table.jpeg
+├── positive_negative.jpeg
+└── sum_of_numbers.jpeg
 ```
-
-The `projects/` directory is an example structure and can be updated as the repository grows.
 
 ## Contributing
 
