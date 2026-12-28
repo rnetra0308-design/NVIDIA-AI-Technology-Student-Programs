@@ -1,0 +1,53 @@
+GOOGLE CLOUD AI HACKATHON
+WEEK 1 – BASELINE ASSESSMENT
+
+Student Name: NETRA R
+Department: CSE
+
+## 1. Python Knowledge
+
+- Variables: I understand that variables are used to store data.
+- Data types: I know that `int` is used to represent whole numbers.
+- Input and output: I understand that `input()` takes input from the user.
+- Conditional statements: I need to improve my understanding of `if`, `else` and `elif`.
+- Loops: I understand the basic purpose of a `while` loop.
+
+## 2. Baseline Quiz
+
+- Total questions: 5
+- Correct answers: 4/5
+- Score: 80%
+
+## 3. Programming Logic
+
+- My current level: Beginner
+- I can write simple programs: Yes, independently.
+
+## 4. Data Literacy
+
+My current understanding of data: I have basic knowledge of data and want to improve my ability to understand and work with data.
+
+## 5. Strengths
+
+- Understanding variables.
+- Identifying the integer data type.
+- Understanding user input.
+- Basic understanding of while loops.
+- Ability to write simple Python programs independently.
+
+## 6. Areas to Improve
+
+- Conditional statements.
+- Python data types.
+- For loops and while loops.
+- Programming logic and problem-solving.
+- Basic data literacy.
+
+## 7. Week 1 Learning Goal
+
+- Improve Python fundamentals.
+- Practise conditional statements and loops.
+- Develop problem-solving skills.
+- Improve basic data literacy.
+
+Assessment Date: 25 December 2026
