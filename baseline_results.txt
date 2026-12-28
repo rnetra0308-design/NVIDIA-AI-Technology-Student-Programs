@@ -1,0 +1,58 @@
+# NVIDIA AI & Data Intelligence – Week 1 Baseline Results
+
+**Student Name:** [Your Name]  
+**Department:** Computer Science and Engineering  
+**Domain:** AI & Data Intelligence  
+**Week:** 1
+
+## 1. Current Knowledge
+
+- Programming Language: Python
+- Python Knowledge: Beginner level
+- Logical Thinking: Basic problem-solving knowledge
+- Data Literacy: Basic understanding of data and information
+
+## 2. Tools and Environment
+
+- Operating System: Windows
+- Programming Language: Python
+- IDE: Visual Studio Code
+- Version Control: Git and GitHub
+- Jupyter Notebook: [Installed / Not Installed]
+
+## 3. Practical Activities
+
+- Practised Python variables and data types.
+- Learned input and output statements.
+- Practised conditional statements.
+- Learned basic loops.
+- Attempted beginner-level logical exercises.
+
+## 4. Baseline Assessment Results
+
+- Python knowledge: Beginner level
+- Logical problem-solving: Basic level
+- Data literacy: Basic level
+- Number of exercises attempted: [Enter actual number]
+- Number of exercises completed correctly: [Enter actual number]
+
+## 5. Challenges and Learning
+
+**Challenges:**
+- Understanding Python programming logic.
+- Writing correct syntax.
+- Applying conditions and loops.
+- Understanding basic data concepts.
+
+**Learning:**
+- Improved understanding of Python fundamentals.
+- Practised basic programming concepts.
+- Developed problem-solving skills.
+
+## 6. Next Week's Plan
+
+- Practise lists, dictionaries and tuples.
+- Learn functions for data cleaning.
+- Understand CSV files.
+- Identify missing and duplicate data.
+- Prepare a cleaned dataset with a README.
